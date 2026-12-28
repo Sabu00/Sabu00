@@ -1,4 +1,4 @@
-# Hi, I'm Samuel
+# Hi, I'm Sam
 
 I'm a Computer Engineering student at the University of Toronto.
 
