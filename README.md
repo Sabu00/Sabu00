@@ -8,8 +8,8 @@ I'm a Computer Engineering student at the University of Toronto.
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/Sabu00/asteroid-run"><img src="https://raw.githubusercontent.com/Sabu00/asteroid-run/main/media/render-layers.gif" width="100%" alt="A frame of Asteroid Run splitting into its five layers"></a></td>
-    <td width="50%"><a href="https://github.com/Sabu00/othello-engine"><img src="https://raw.githubusercontent.com/Sabu00/othello-engine/main/media/self-play.gif" width="100%" alt="The Othello AI playing itself in the terminal"></a></td>
+    <td width="50%"><a href="https://github.com/Sabu00/asteroid-run"><img src="media/asteroid-run.gif" width="100%" alt="A frame of Asteroid Run splitting into its five layers"></a></td>
+    <td width="50%"><a href="https://github.com/Sabu00/othello-engine"><img src="media/othello.gif" width="100%" alt="The Othello AI playing itself in the terminal"></a></td>
   </tr>
   <tr>
     <td valign="top"><b><a href="https://github.com/Sabu00/asteroid-run">Asteroid Run</a></b><br>A tilt-controlled space game on an FPGA<br><code>Verilog</code> <code>DE1-SoC</code> <code>I2C</code> <code>VGA</code></td>
