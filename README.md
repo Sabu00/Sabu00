@@ -17,7 +17,7 @@ I'm a Computer Engineering student at the University of Toronto.
   </tr>
 </table>
 
-## Right now
+## Currently
 
 - **aUToronto:** object tracking team member
 - **NeurotechUofT:** hardware team member for Project FOCUS
