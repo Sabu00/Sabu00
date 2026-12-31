@@ -30,4 +30,4 @@ I'm a Computer Engineering student at the University of Toronto.
 
 ## Tools
 
-`C` `C++` `Verilog` `Python` `MATLAB` · `Quartus` `ModelSim` `LTspice` · `ROS 2` `Git` `Linux`
+`C` `C++` `Verilog` `Python` `MATLAB` · `Quartus` `ModelSim` `LTspice` `KiCad` · `ROS 2` `Git` `Linux`
